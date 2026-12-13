@@ -23,27 +23,6 @@ on demand loading
 dynamix imoprt
 
 
-/*
-/**
- * header
- * logo
- * nav items
- *
- * body
- * search
- * restaurantcontainer
- * restaurantcard
- img
-  name of res star rating ,cusine
- *
- * footer
-
- copyRight
- link
-Address
-contact
-
- */*/
 
 
  
